@@ -1,3 +1,4 @@
+
 namespace Pescaderia.Domain.Common;
 
 public abstract class EntidadBase
